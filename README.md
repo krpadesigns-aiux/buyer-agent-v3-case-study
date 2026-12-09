@@ -33,7 +33,7 @@ If you are reviewing this as evidence of product-design and AI-systems work, sta
 - documenting architecture decisions so future engineers or agents can work safely
 - connecting product design to implementation, verification, and auditability
 
-The full production repository remains private. This public repository intentionally exposes the design reasoning, system model, representative implementation, and verification artifacts that are useful for review without publishing credentials or infrastructure-sensitive details.
+The full application repository remains private. This public repository intentionally exposes the design reasoning, system model, representative implementation, and verification artifacts that are useful for review without publishing credentials or infrastructure-sensitive details.
 
 ## V3 system model
 
@@ -113,3 +113,11 @@ The key shift in V3 is not visual polish. It is the move from a promising protot
 ---
 
 **Private implementation details, credentials, environment configuration, internal agent memory, and infrastructure-sensitive files are intentionally excluded from this public repository.**
+
+
+## Spec-driven development evidence
+
+- [Specification-driven development](docs/SPEC-DRIVEN-DEVELOPMENT.md)
+- [Implementation history](docs/verification/IMPLEMENTATION-HISTORY.md)
+- [Requirements traceability](docs/verification/TRACEABILITY-MATRIX.md)
+- [Enterprise extension](docs/enterprise-extension.md)
