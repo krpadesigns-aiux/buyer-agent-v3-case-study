@@ -13,6 +13,12 @@ V3 evolves the project from a functional prototype into a **spec-driven, auditab
 - **Product evolution — V0 → V4:** https://www.figma.com/design/mG0JTDjA5yWNqYqDaLccK0
 - **AI Use Case Canvas:** https://www.figma.com/board/U4CCYRRJHLw1FIAuanZOPM
 
+## Enterprise Edition
+
+**[Enterprise Edition — behavioral specifications, authority lifecycle and verification](https://github.com/krpadesigns-aiux/buyer-agent-enterprise/tree/main/docs)**
+
+The independent enterprise exploration extends bounded household purchasing principles into delegated organizational purchasing authority. Its implementation is separate from this Personal Edition.
+
 ## For hiring teams — 2-minute tour
 
 If you are reviewing this as evidence of product-design and AI-systems work, start here:
